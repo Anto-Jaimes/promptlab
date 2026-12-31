@@ -1,0 +1,19 @@
+{
+  "name": "promptlab-backend",
+  "version": "1.0.0",
+  "description": "PromptLab AI Prompt Studio API built with Hono, Node.js, and TypeScript",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.1",
+    "hono": "^4.7.10"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
